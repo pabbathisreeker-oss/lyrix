@@ -1,3 +1,10 @@
+ts is bad
+
+
+
+
+
+
 # LYRIX
 
 An original Windows desktop music and synchronized lyrics experience built with **Python 3.11.9+**, **PySide6 (Qt Widgets + Qt Quick/QML)**, **Windows GSMTC**, **LRCLIB**, **Pillow**, and **SQLite**.
